@@ -33,7 +33,7 @@ optional = true
 
 [tool.poetry.group.unit.dependencies]
 pytest = "^9.2.0"
-coverage = {version = "^7.17.4", extras = ["toml"], markers = "python_version >= '3.11'"}
+coverage = {version = "^7.18.0", extras = ["toml"], markers = "python_version >= '3.11'"}
 ops = {version = "^3.10.0", extras = ["testing"]}
 
 [tool.poetry.group.integration]
