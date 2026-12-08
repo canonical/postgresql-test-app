@@ -8,7 +8,7 @@ requires-poetry = ">=2.0.0"
 [tool.poetry.dependencies]
 python = "^3.10"
 ops-lib-pgsql = "^1.4"
-ops = "^3.10.0"
+ops = "^3.10.1"
 tenacity = "^9.2.1"
 psycopg2 = "^2.9.13"
 
@@ -34,7 +34,7 @@ optional = true
 [tool.poetry.group.unit.dependencies]
 pytest = "^9.2.0"
 coverage = {version = "^7.18.0", extras = ["toml"], markers = "python_version >= '3.11'"}
-ops = {version = "^3.10.0", extras = ["testing"]}
+ops = {version = "^3.10.1", extras = ["testing"]}
 
 [tool.poetry.group.integration]
 optional = true
