@@ -319,14 +319,14 @@ files = [
 
 [[package]]
 name = "idna"
-version = "3.20"
+version = "3.21"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["integration"]
 files = [
-    {file = "idna-3.20-py3-none-any.whl", hash = "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"},
-    {file = "idna-3.20.tar.gz", hash = "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"},
+    {file = "idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"},
+    {file = "idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"},
 ]
 
 [package.extras]
@@ -490,14 +490,14 @@ yaml = ["pyyaml"]
 
 [[package]]
 name = "opentelemetry-api"
-version = "1.45.2"
+version = "1.46.1"
 description = "OpenTelemetry Python API"
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "charm-libs", "unit"]
 files = [
-    {file = "opentelemetry_api-1.45.2-py3-none-any.whl", hash = "sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34"},
-    {file = "opentelemetry_api-1.45.2.tar.gz", hash = "sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4"},
+    {file = "opentelemetry_api-1.46.1-py3-none-any.whl", hash = "sha256:d1250d198381c8e55dc42239e073a9c413cd4149281419971ab766f9e8e2e4b5"},
+    {file = "opentelemetry_api-1.46.1.tar.gz", hash = "sha256:070965952c8c5c5fe4784b19c1a413aaa9d4f9e0651bc3cbac4aa8a74888acd9"},
 ]
 
 [package.dependencies]
@@ -505,25 +505,25 @@ typing-extensions = ">=4.5.0"
 
 [[package]]
 name = "ops"
-version = "3.10.0"
+version = "3.10.1"
 description = "The Python library behind great charms"
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "charm-libs", "unit"]
 files = [
-    {file = "ops-3.10.0-py3-none-any.whl", hash = "sha256:4bc09721235c9ef3a1a4e258e67dc6129e0ed633236dbcfa63fb8470aaaa999c"},
-    {file = "ops-3.10.0.tar.gz", hash = "sha256:f7cc8fc426bab5c76b29589c3385936f2d37b8701ab7ae65dd47b0f31fa54364"},
+    {file = "ops-3.10.1-py3-none-any.whl", hash = "sha256:0897469b92555ca5aae479559e125fe2dea78c2b091e0c05e2341c7875695ac9"},
+    {file = "ops-3.10.1.tar.gz", hash = "sha256:47b115808a07b947c7c371fab5dd2d0f55b173a294c66130a550925e9c36b93b"},
 ]
 
 [package.dependencies]
 opentelemetry-api = ">=1.0,<2.0"
-ops-scenario = {version = "8.10.0", optional = true, markers = "extra == \"testing\""}
+ops-scenario = {version = "8.10.1", optional = true, markers = "extra == \"testing\""}
 pyyaml = "==6.*"
 websocket-client = "==1.*"
 
 [package.extras]
-testing = ["ops-scenario (==8.10.0)"]
-tracing = ["ops-tracing (==3.10.0)"]
+testing = ["ops-scenario (==8.10.1)"]
+tracing = ["ops-tracing (==3.10.1)"]
 
 [[package]]
 name = "ops-lib-pgsql"
@@ -544,18 +544,18 @@ PyYAML = "*"
 
 [[package]]
 name = "ops-scenario"
-version = "8.10.0"
+version = "8.10.1"
 description = "Python library providing a state-transition testing API for Operator Framework charms."
 optional = false
 python-versions = ">=3.10"
 groups = ["unit"]
 files = [
-    {file = "ops_scenario-8.10.0-py3-none-any.whl", hash = "sha256:333c21d54fb45654a42d1e2c576db509676f72f9f890db5bf1f576213e43391d"},
-    {file = "ops_scenario-8.10.0.tar.gz", hash = "sha256:604a75e975b4975ec0c62002d32caf11ef54f93cd97685e4359643cd3c59bee2"},
+    {file = "ops_scenario-8.10.1-py3-none-any.whl", hash = "sha256:beec45682aaca39fc57b79350e7917ca4049c50c82a34473de58710ece63437e"},
+    {file = "ops_scenario-8.10.1.tar.gz", hash = "sha256:452119432417d88c67e688083912ae7fc2e51c10d65f84bd4b59cb855617b30b"},
 ]
 
 [package.dependencies]
-ops = "3.10.0"
+ops = "3.10.1"
 pyyaml = ">=6.0.1"
 typing-extensions = ">=4.9.0"
 
